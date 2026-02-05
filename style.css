@@ -1,0 +1,215 @@
+header{
+    height: 84px;
+    background-color: #007765;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    
+    
+}
+
+header > section {
+    width: 100%;
+    max-width: 1200px; /* Ограничиваем максимальную ширину */
+    margin: 0 auto; /* Центрируем секцию */
+    display: flex;
+    justify-content: space-between; /* Разделяем на две части */
+    align-items: center; /* Вертикальное центрирование */
+}
+
+header img{
+    height: 40px;
+    width: auto;
+}
+
+header p{
+    color: #fff;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+
+}
+
+#the-problem, #PiedPiperCoin {
+    scroll-margin-top: 100px; /* Высота вашего header */
+}
+
+.section_1 {
+    background-image: url(images/section_1_back2.png);
+    height: 403px;
+    background-size: cover;
+}
+
+main {
+    padding-top: 84px;
+}
+
+h1{
+    color: #fff;
+    font-family: 'Roboto', sans-serif;
+    font-size: 72px;
+    font-weight: 500;
+}
+
+.section_1__h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.section_2__article{
+    width: 1120px;
+    margin: 0 auto; /* Центрируем блок по горизонтали */
+}
+
+    
+
+h2{
+    color:#007765;
+    font-family: 'Roboto', sans-serif;
+    font-size: 64px;
+    font-weight: 570;
+    text-align: center;
+}
+
+.section_2__desc{
+    font-family: 'Roboto', sans-serif;
+    font-size: 32px;
+    font-weight: 500;
+    padding: 0px 0px 70px 0px;
+}
+
+.section_3 {
+    background-image: url(images/image-14.png);
+    height: 403px;
+    background-size: cover;
+    background-position: center center;
+    display: flex; /* Добавьте это! */
+    align-items: center; /* Добавьте это! */
+}
+
+.section_3__article{
+    width: 893px;
+    height: 228px;
+    margin: 0 auto;
+    display: flex; 
+    align-items: center; /* Вертикальное центрирование */
+    justify-content: center; /* Горизонтальное центрирование (опционально) */
+
+}
+
+.section_3__article > p{
+    font-family: 'Roboto', sans-serif;
+    font-size: 48px;
+    font-weight: 500;
+    color: #fff;
+    text-align: center;
+    font-style: italic;
+    margin: 0;
+}
+
+
+.section_4__img{
+    width: 115px;
+    height: 115px;
+    margin: 0px 40px 0px 0px;
+}
+
+.section_4__article{
+    width: 1120px;
+    margin: 0 auto;
+}
+
+.section_4__article p{
+    font-family: 'Roboto', sans-serif;
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.section_4__div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section_5{
+    background-color: #EEE;
+    width: 100%;
+    
+}
+
+.section_5__article{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.section_5__div{
+    width: 350px;
+    height: 283px;
+    text-align: center;
+    margin: 0 auto;
+    padding: 0px 0px 54px 0px;
+}
+
+.section_5__img{
+    width: 168px;
+    height: 168px;
+}
+
+.section_5__full-name{
+    color: #007765;
+    font-family: 'Roboto', sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+    padding: 10px 0px 0px 0px;
+}
+
+.section_5__job-title{
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    font-style: italic;
+    margin: 0;
+    padding: 0;
+}
+
+.section_5__team-auf {
+    padding: 60px 0px 6px 0px;
+}
+
+.section-footer{
+    background-color: #333;
+    height: 176px;
+    display: flex;           
+    justify-content: center; 
+    align-items: center;
+}
+
+.section-footer__article{
+    color: #fff;
+    width: 540px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    margin: 0;
+    text-align: center;
+    
+}
+
+
+
+a {
+    text-decoration: none;
+    color: #fff;
+}
+
+
+
